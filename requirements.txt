@@ -1,0 +1,15 @@
+# Multi-Agent Email System Requirements
+
+# Core dependencies
+ollama>=0.1.0
+
+# Visualization
+matplotlib>=3.7.0
+networkx>=3.0
+
+# Data handling
+python-dotenv>=1.0.0
+
+# Optional: For enhanced features
+# requests>=2.31.0
+# pandas>=2.0.0
